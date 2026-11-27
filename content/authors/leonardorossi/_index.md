@@ -71,7 +71,7 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - PhD Students
+  - Alumni
 ---
 
 Leonardo Rossi is a PhD Student in Material, Mechatronics and Systems Engineering at the University of Trento. His research focuses on robot learning, with particular emphasis on Reinforcement Learning and Foundation Models for robotics. A central aspect of his work is the development of methods that aim to enhance safety, robustness to irreversible events, and reliability of robotic systems in real-world environments.

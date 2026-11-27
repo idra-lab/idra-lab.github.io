@@ -71,7 +71,7 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Researchers
+  - Alumni
 ---
 
 Jessica Alejandra Villalobos is a Research Fellow at the University of Trento in the Department of Industrial Engineering. Her research work includes the analysis and modeling of human motion for robotic applications, human-robot interaction, and the control of industrial collaborative robots. She is currently working on the development of approaches for safe robot manipulation.

@@ -67,6 +67,6 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Researchers
+  - Alumni
 ---
 Jiatao worked as an assistant research scientist at the Chinese University of Hong Kong (Shenzhen) from 2020 to 2022. From 2022 to 2025, he worked as a Postdoc Research Fellow in Cognitive Robotics at TU Delft, NL. Now, he works as a Research Fellow in the Department of Industrial Engineering at the University of Trento. His research interests include system modelling and control, optimal control, robot learning and their application to robotics, such as humanoids and quadrupeds.
