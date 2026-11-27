@@ -39,6 +39,10 @@ Patient digital twins aim to create accurate, patient-specific virtual represent
 - Use of digital twins to procedure planning, simulation, and decision support in medical robotics.
 
 
+## Projects
+
+- [SIRING-IA](/project/siring-ia/) - AI-guided robotic system for mammography and ultrasound-guided breast biopsy assistance (Fondazione VRT, 2026).
+
 ## The Team
 
 Our interdisciplinary team comprises experts in robotics, estimation, and artificial intelligence. We collaborate closely with medical professionals to ensure our solutions meet clinical needs and standards.
