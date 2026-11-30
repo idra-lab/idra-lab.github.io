@@ -32,7 +32,7 @@ Expected outcomes include:
 ## Team
 
 - **Robotics** (University of Trento): [Edoardo Lamon](/author/edoardo-lamon/), PhD (Principal Investigator), [Luca Beber](/author/luca-beber/) (tissue physical models and safe control), [Davide Nardi](/author/davide-nardi/) (teleoperation and human-robot interfaces), [Antonella Rech](/author/antonella-rech/) (real-time visual anatomical models).
-- **AI and medical imaging**: Selene Tomassini, PhD, and Letizia Girardi (multimodal image analysis and fusion).
+- **AI and medical imaging** ([BEAR](https://bear.disi.unitn.it/), University of Trento): Selene Tomassini, PhD, and Letizia Girardi (multimodal image analysis and fusion).
 - **Clinical team** (ASUIT): Marvi Valentini, MD, Anna Ventriglia, MD, and Prof. Carlo C. Quattrocchi, MD, (clinical requirements, supervision, and validation).
 
 ![The SIRING-IA team at the project kick-off meeting.](meeting.jpg "The SIRING-IA team at the project kick-off meeting.")
