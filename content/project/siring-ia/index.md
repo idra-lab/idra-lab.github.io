@@ -10,10 +10,6 @@ date_end: '2026-12-15'
 
 This is a research project funded by Fondazione VRT (Bando VRT 2026), in collaboration with the Breast and Radiology Units of the *Azienda Sanitaria Universitaria Integrata del Trentino* (ASUIT).
 
-- 10-month project: February 2026-December 2026
-- Interdisciplinary team bringing together robotics, AI for medical imaging, and clinical practice
-- Pre-clinical validation on public/synthetic datasets and realistic phantoms (no patients involved)
-
 ## Vision
 
 SIRING-IA aims to develop and validate, at pre-clinical level, an intelligent robotic system that supports clinicians during mammography follow-up and ultrasound-guided breast biopsy. By integrating AI, collaborative robotics, and medical imaging, the system assists the clinician in localizing lesions and positioning the ultrasound probe during interventional procedures, improving accuracy and workflow efficiency while keeping the physician at the center of the process.
@@ -35,8 +31,8 @@ Expected outcomes include:
 
 ## Team
 
-- **Robotics** (University of Trento): [Edoardo Lamon](/author/edoardo-lamon/) (Principal Investigator), [Luca Beber](/author/luca-beber/) (tissue physical models and safe control), [Davide Nardi](/author/davide-nardi/) (teleoperation and human-robot interfaces), [Antonella Rech](/author/antonella-rech/) (real-time visual anatomical models).
-- **AI and medical imaging**: Selene Tomassini and Letizia Girardi (multimodal image analysis and fusion).
-- **Clinical team** (ASUIT): Marvi Valentini, Anna Ventriglia, and Carlo C. Quattrocchi (clinical requirements, supervision, and validation).
+- **Robotics** (University of Trento): [Edoardo Lamon](/author/edoardo-lamon/), PhD (Principal Investigator), [Luca Beber](/author/luca-beber/) (tissue physical models and safe control), [Davide Nardi](/author/davide-nardi/) (teleoperation and human-robot interfaces), [Antonella Rech](/author/antonella-rech/) (real-time visual anatomical models).
+- **AI and medical imaging**: Selene Tomassini, PhD, and Letizia Girardi (multimodal image analysis and fusion).
+- **Clinical team** (ASUIT): Marvi Valentini, MD, Anna Ventriglia, MD, and Prof. Carlo C. Quattrocchi, MD, (clinical requirements, supervision, and validation).
 
 ![The SIRING-IA team at the project kick-off meeting.](meeting.jpg "The SIRING-IA team at the project kick-off meeting.")
