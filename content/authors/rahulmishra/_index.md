@@ -73,4 +73,4 @@ user_groups:
   - PhD Students
 ---
 
-Write your bio here
+Rahul Mishra is a PhD student in Robotics at the University of Trento. His research focuses on robot perception and planning, particularly how robots can plan and navigate to perceive their environment more efficiently. Before joining Trento, he worked in the robot perception research and the test and verification groups at Dyson, and on quadruped SLAM at the Bristol Robotics Laboratory. He holds an MSc in Robotics from the University of Bristol, where his dissertation used spiking neural networks for whisker-based tactile perception. He is also interested in legged robots.
